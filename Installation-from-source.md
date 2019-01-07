@@ -55,14 +55,14 @@ And initialize the database with the `database` command.
     # cd bin
     # php database.php init
 
-# Setup npm
+## Setup npm
 
 Finally the web part is developed using `npm` so prepare the javascript modules and create the bundle.
 
     # npm install 
     # ./node_modules/.bin/webpack index.js --mode=production
 
-# Setup Apache
+## Setup Apache
 
 Finally configure your site to include the `runnerupweb` alias.
 
@@ -74,7 +74,7 @@ Finally configure your site to include the `runnerupweb` alias.
 
 If using a distribution that incorporates `selinux` more configuration is needed. You need to provide read access to the `runnerupweb` directory and write permissions to the store and log directory.
 
-# Initial application configuration
+## Initial application configuration
 
 Now the `runnerupweb` should be available in your apache. Just go to the url `http(s)://<yourserver>:<yourport>/runnerupweb/` and login with the default `admin` user created by the database command (password `admin`). Go to user information and change initial password for `admin`. Click on user management and create a normal user.
 
